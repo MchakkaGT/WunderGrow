@@ -1,0 +1,656 @@
+{
+  "modules": [
+    {
+      "id": "mod-1",
+      "title": "Mealworm Biology & Lifecycle",
+      "topic": "biology",
+      "orderIndex": 0,
+      "levels": [
+        {
+          "id": "mod1-L1",
+          "title": "What Are Mealworms?",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Meet the Mealworm",
+                "body": "Mealworms are the larval stage of the darkling beetle (Tenebrio molitor). Despite their name, they're not actually worms — they're insects! Mealworms belong to the order Coleoptera (beetles) and the family Tenebrionidae.\n\nThey are naturally found in grain storage environments, where they feed on organic debris, grains, and plant material."
+              },
+              {
+                "title": "Why Farm Mealworms?",
+                "body": "Mealworm farming has gained worldwide interest because of several key advantages:\n\n• High protein content (~50% protein)\n• Efficient feed conversion\n• Minimal water use compared to livestock\n• Valuable by-products like fertilizer and chitin\n• Ability to consume agricultural waste\n\nToday, mealworms are produced at scales ranging from small home farms to industrial protein facilities."
+              },
+              {
+                "title": "Species Overview",
+                "body": "The most commonly farmed species is Tenebrio molitor, also known as the yellow mealworm. A less common relative is Tenebrio obscurus.\n\nBoth species share similar farming requirements and lifecycle patterns, but T. molitor is preferred for its faster growth rate and higher nutritional value."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod1-L2",
+          "title": "The Four Life Stages",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Complete Metamorphosis",
+                "body": "Mealworms undergo complete metamorphosis with four distinct stages:\n\n1. Egg\n2. Larva (the \"mealworm\")\n3. Pupa\n4. Adult beetle\n\nUnder optimal conditions (25–28°C), the lifecycle repeats continuously in farming environments. Understanding each stage is essential for successful farming."
+              },
+              {
+                "title": "Egg Stage",
+                "body": "Duration: approximately 3–19 days depending on temperature.\n\nFemale beetles lay tiny, white, bean-shaped eggs in the substrate (grain or bran). A single female may lay 200–500 eggs during her lifespan.\n\nThe eggs are very small and difficult to see with the naked eye, which is why farmers separate adult beetles into dedicated laying trays."
+              },
+              {
+                "title": "Larval Stage",
+                "body": "Duration: 8–12 weeks under optimal conditions.\n\nThis is the most important stage for farming — larvae accumulate protein and fat that make them valuable. During this stage, larvae molt 9–20 times as they grow to a final size of 20–32 mm.\n\nLarvae avoid light, burrow in substrate, and feed continuously. This stage has the highest nutritional value and is when mealworms are usually harvested."
+              },
+              {
+                "title": "Pupa & Adult Stages",
+                "body": "Pupa Stage (5–20 days): After reaching full size, larvae transform into pupae. This is a non-feeding, immobile stage where internal metamorphosis occurs. Pupae are vulnerable and should be separated to prevent cannibalism.\n\nAdult Beetle Stage (2–3 month lifespan): Adults emerge as darkling beetles. Their primary role is reproduction — they mate and lay eggs to continue the farming cycle."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod1-M1",
+          "title": "Match Life Stages",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match each life stage to its description.",
+            "pairs": [
+              { "id": "pair-1", "left": "Egg", "right": "Tiny and white", "reviewLevelId": "mod1-L2", "reviewPageIndex": 1 },
+              { "id": "pair-2", "left": "Larva", "right": "The mealworm", "reviewLevelId": "mod1-L2", "reviewPageIndex": 2 },
+              { "id": "pair-3", "left": "Pupa", "right": "Non-feeding stage", "reviewLevelId": "mod1-L2", "reviewPageIndex": 3 },
+              { "id": "pair-4", "left": "Adult Beetle", "right": "Lays eggs", "reviewLevelId": "mod1-L2", "reviewPageIndex": 3 }
+            ]
+          }
+        },
+        {
+          "id": "mod1-Q1",
+          "title": "Biology Quiz",
+          "type": "quiz",
+          "coins": 25,
+          "content": {
+            "questions": [
+              {
+                "question": "What is the scientific name of the yellow mealworm?",
+                "options": [
+                  "Tenebrio molitor",
+                  "Tenebrio obscurus",
+                  "Bombyx mori",
+                  "Hermetia illucens"
+                ],
+                "correct_index": 0,
+                "reviewLevelId": "mod1-L1",
+                "reviewPageIndex": 2
+              },
+              {
+                "question": "How many stages are in a mealworm's lifecycle?",
+                "options": ["2", "3", "4", "5"],
+                "correct_index": 2,
+                "reviewLevelId": "mod1-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "Which lifecycle stage is most valuable for farming?",
+                "options": ["Egg", "Larva", "Pupa", "Adult beetle"],
+                "correct_index": 1,
+                "reviewLevelId": "mod1-L2",
+                "reviewPageIndex": 2
+              },
+              {
+                "question": "How many eggs can a female beetle lay in her lifetime?",
+                "options": ["10–50", "50–100", "200–500", "1000–2000"],
+                "correct_index": 2,
+                "reviewLevelId": "mod1-L2",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "What order do mealworm beetles belong to?",
+                "options": ["Lepidoptera", "Diptera", "Coleoptera", "Hymenoptera"],
+                "correct_index": 2,
+                "reviewLevelId": "mod1-L1",
+                "reviewPageIndex": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-2",
+      "title": "Farm Setup & Housing",
+      "topic": "setup",
+      "orderIndex": 1,
+      "levels": [
+        {
+          "id": "mod2-L1",
+          "title": "Housing Systems",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Stacked Tray Systems",
+                "body": "Mealworms are commonly farmed using stacked tray systems. A typical layout separates each lifecycle stage:\n\n• Tray 1: Adult beetles (egg laying)\n• Tray 2: Eggs hatching\n• Tray 3: Young larvae\n• Tray 4: Growing larvae\n• Tray 5: Harvest-ready larvae\n\nSeparating stages improves productivity and prevents cannibalism between different life stages."
+              },
+              {
+                "title": "Container Options",
+                "body": "Mealworms can be raised in:\n\n• Plastic storage bins (home scale)\n• Shallow trays (small-medium farms)\n• Stackable farming racks (commercial)\n• Automated vertical systems (industrial)\n\nSubstrate depth should be 2–10 cm of bran or grain. Containers should be smooth-sided to prevent escape and have adequate ventilation."
+              },
+              {
+                "title": "Scaling Up",
+                "body": "Large-scale insect farms use automated systems:\n\n• Climate-controlled rooms\n• Vertical tray stacks\n• Robotic sorting systems\n• Controlled breeding cycles\n\nIndustrial goals focus on maximizing larval biomass, harvesting before pupation, and collecting frass (insect manure) as fertilizer."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod2-L2",
+          "title": "Environment & Climate",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Temperature",
+                "body": "Temperature is the most critical factor for mealworm farming:\n\n• Optimal growth: 25–28°C\n• Acceptable range: 20–30°C\n• Below 20°C: growth slows significantly\n• Above 30°C: increased mortality risk\n\nConsistent temperature is more important than hitting the exact optimal — fluctuations stress the colony."
+              },
+              {
+                "title": "Humidity & Ventilation",
+                "body": "Humidity: Maintain moderate levels of 50–70%. Too much moisture causes mold growth; too little causes dehydration.\n\nVentilation: Required to prevent mold and maintain air quality. Containers should have mesh or perforated lids.\n\nLighting: Mealworms prefer dark environments. Keep them away from direct light, but normal room lighting is fine."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod2-M1",
+          "title": "Match Equipment to Purpose",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match each piece of equipment to its purpose in mealworm farming.",
+            "pairs": [
+              { "id": "pair-1", "left": "Plastic bins", "right": "Home-scale housing", "reviewLevelId": "mod2-L1", "reviewPageIndex": 1 },
+              { "id": "pair-2", "left": "Mesh screen", "right": "Sifting frass from larvae", "reviewLevelId": "mod3-L2", "reviewPageIndex": 0 },
+              { "id": "pair-3", "left": "Thermometer", "right": "Monitoring temperature", "reviewLevelId": "mod2-L2", "reviewPageIndex": 0 },
+              { "id": "pair-4", "left": "Ventilated lid", "right": "Preventing mold growth", "reviewLevelId": "mod2-L2", "reviewPageIndex": 1 }
+            ]
+          }
+        },
+        {
+          "id": "mod2-Q1",
+          "title": "Setup Quiz",
+          "type": "quiz",
+          "coins": 25,
+          "content": {
+            "questions": [
+              {
+                "question": "What is the optimal temperature range for mealworm farming?",
+                "options": ["15–20°C", "25–28°C", "30–35°C", "35–40°C"],
+                "correct_index": 1,
+                "reviewLevelId": "mod2-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "Why are lifecycle stages separated into different trays?",
+                "options": [
+                  "For easier counting",
+                  "To prevent cannibalism and improve productivity",
+                  "Because they need different temperatures",
+                  "For aesthetic reasons"
+                ],
+                "correct_index": 1,
+                "reviewLevelId": "mod2-L1",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "What humidity range is recommended for mealworm farming?",
+                "options": ["10–20%", "30–40%", "50–70%", "80–100%"],
+                "correct_index": 2,
+                "reviewLevelId": "mod2-L2",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "What is the recommended substrate depth?",
+                "options": ["0.5–1 cm", "2–10 cm", "15–20 cm", "25–30 cm"],
+                "correct_index": 1,
+                "reviewLevelId": "mod2-L1",
+                "reviewPageIndex": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-3",
+      "title": "Feeding & Care",
+      "topic": "care",
+      "orderIndex": 2,
+      "levels": [
+        {
+          "id": "mod3-L1",
+          "title": "Diet & Nutrition",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "What Mealworms Eat",
+                "body": "Mealworms are detritivores — they feed on decaying organic materials.\n\nBase substrate (dry feed):\n• Wheat bran (most common)\n• Oats and oat bran\n• Grain byproducts\n• Cornmeal\n\nWheat bran is widely preferred because it supports fast development and high survival rates."
+              },
+              {
+                "title": "Moisture Sources",
+                "body": "Mealworms get their water from fresh fruits and vegetables placed on top of the substrate:\n\n• Potatoes (most popular — long-lasting)\n• Carrots\n• Apples\n• Lettuce and cabbage\n• Vegetable scraps\n\nImportant: Remove uneaten produce before it molds. Replace moisture sources every 2–3 days."
+              },
+              {
+                "title": "Feeding Schedule",
+                "body": "A simple feeding routine:\n\n• Keep substrate topped up (2–5 cm deep)\n• Add fresh vegetable slices every 2–3 days\n• Remove any moldy food immediately\n• Observe consumption rate and adjust amounts\n\nOverfeeding vegetables can cause excess moisture and mold. Underfeeding slows growth."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod3-L2",
+          "title": "Maintenance & Health",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Cleaning & Sifting",
+                "body": "Regular cleaning keeps your colony healthy:\n\nWaste accumulation includes:\n• Molted exoskeletons (shed skins)\n• Dead larvae\n• Frass (insect manure)\n\nPeriodically sift bins to separate larvae from frass and leftover food. A mesh screen or kitchen sieve works well for small farms."
+              },
+              {
+                "title": "Disease & Pest Control",
+                "body": "Common issues and solutions:\n\n• Mold: Remove wet food promptly, improve ventilation\n• Grain mites: Sterilize substrate before use, maintain cleanliness\n• Overcrowding: Split colonies when density is too high\n• Low activity: Check temperature and moisture levels\n\nPrevention is key — a clean, well-ventilated environment prevents most problems."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod3-M1",
+          "title": "Match Diet to Needs",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match each food item to its role in the mealworm diet.",
+            "pairs": [
+              { "id": "pair-1", "left": "Wheat Bran", "right": "Dry feed base", "reviewLevelId": "mod3-L1", "reviewPageIndex": 0 },
+              { "id": "pair-2", "left": "Potatoes", "right": "Moisture source", "reviewLevelId": "mod3-L1", "reviewPageIndex": 1 },
+              { "id": "pair-3", "left": "Frass", "right": "Waste to be sifted", "reviewLevelId": "mod3-L2", "reviewPageIndex": 0 },
+              { "id": "pair-4", "left": "Mold", "right": "Sign of overfeeding", "reviewLevelId": "mod3-L2", "reviewPageIndex": 1 }
+            ]
+          }
+        },
+        {
+          "id": "mod3-Q1",
+          "title": "Care Quiz",
+          "type": "quiz",
+          "coins": 25,
+          "content": {
+            "questions": [
+              {
+                "question": "What is the most common base substrate for mealworms?",
+                "options": ["Rice", "Wheat bran", "Sand", "Sawdust"],
+                "correct_index": 1,
+                "reviewLevelId": "mod3-L1",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "How often should moisture sources (vegetables) be replaced?",
+                "options": ["Every day", "Every 2–3 days", "Once a week", "Once a month"],
+                "correct_index": 1,
+                "reviewLevelId": "mod3-L1",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "What is 'frass'?",
+                "options": [
+                  "Mealworm eggs",
+                  "A type of beetle",
+                  "Insect manure",
+                  "A substrate material"
+                ],
+                "correct_index": 2,
+                "reviewLevelId": "mod3-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "What is the main cause of mold in mealworm bins?",
+                "options": [
+                  "Too much light",
+                  "Excess moisture from wet food",
+                  "Low temperature",
+                  "Overcrowding"
+                ],
+                "correct_index": 1,
+                "reviewLevelId": "mod3-L2",
+                "reviewPageIndex": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-4",
+      "title": "Products & Uses",
+      "topic": "products",
+      "orderIndex": 3,
+      "levels": [
+        {
+          "id": "mod4-L1",
+          "title": "Mealworm Products",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Protein for Humans",
+                "body": "Mealworms contain approximately 50% protein along with healthy fats, vitamins, and minerals.\n\nHuman food products include:\n• Dried mealworms (snack)\n• Mealworm flour\n• Protein powders\n• Protein bars\n• Baked goods ingredients\n\nMealworms are increasingly recognized as a sustainable protein source for the growing global population."
+              },
+              {
+                "title": "Animal Feed",
+                "body": "Mealworms are widely used as feed for:\n\n• Poultry and chickens\n• Fish (aquaculture)\n• Reptiles and amphibians\n• Pet birds\n• Zoo animals\n\nThey can replace fishmeal or soybean protein in some animal diets, reducing pressure on marine ecosystems."
+              },
+              {
+                "title": "Other Products",
+                "body": "Beyond food, mealworm farming produces valuable byproducts:\n\nChitin: The exoskeleton contains chitin, used in pharmaceuticals, cosmetics, and biodegradable materials.\n\nFrass Fertilizer: Mealworm frass is rich in nitrogen, phosphorus, and potassium. It enhances plant growth and increases soil microbial activity. Used on crops like barley, zucchini, and chard.\n\nWaste Processing: Mealworms can consume plant waste, food scraps, and agricultural residues, helping reduce organic waste volume."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod4-L2",
+          "title": "Sustainability",
+          "type": "lesson",
+          "coins": 10,
+          "content": {
+            "pages": [
+              {
+                "title": "Environmental Benefits",
+                "body": "Compared with traditional livestock, mealworm farming offers:\n\n• Lower land requirements\n• Lower greenhouse gas emissions\n• High feed efficiency\n• Rapid reproduction cycles\n• Use of organic waste streams\n\nThese properties make mealworms promising for future food and circular agriculture systems."
+              },
+              {
+                "title": "Challenges & Future",
+                "body": "Despite advantages, mealworm farming faces challenges:\n\n• Scaling automation for commercial production\n• Regulatory approval for human consumption in some regions\n• Controlling disease and mites at scale\n• Harvesting and processing costs\n\nFuture research areas include improved feed efficiency, genetic selection for faster growth, automated harvesting, and waste-to-protein systems."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod4-M1",
+          "title": "Match Products",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match the mealworm product to its primary use.",
+            "pairs": [
+              { "id": "pair-1", "left": "Dried Larvae", "right": "High-protein snack", "reviewLevelId": "mod4-L1", "reviewPageIndex": 0 },
+              { "id": "pair-2", "left": "Chitin", "right": "Cosmetics", "reviewLevelId": "mod4-L1", "reviewPageIndex": 2 },
+              { "id": "pair-3", "left": "Frass Fertilizer", "right": "Soil enhancer", "reviewLevelId": "mod4-L1", "reviewPageIndex": 2 },
+              { "id": "pair-4", "left": "Live Mealworms", "right": "Poultry feed", "reviewLevelId": "mod4-L1", "reviewPageIndex": 1 }
+            ]
+          }
+        },
+        {
+          "id": "mod4-Q1",
+          "title": "Products Quiz",
+          "type": "quiz",
+          "coins": 25,
+          "content": {
+            "questions": [
+              {
+                "question": "Approximately what percentage of mealworm dry weight is protein?",
+                "options": ["10%", "25%", "50%", "75%"],
+                "correct_index": 2,
+                "reviewLevelId": "mod4-L1",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "What is chitin used for?",
+                "options": [
+                  "Animal feed only",
+                  "Pharmaceuticals, cosmetics, and biodegradable materials",
+                  "Construction materials",
+                  "Fuel production"
+                ],
+                "correct_index": 1,
+                "reviewLevelId": "mod4-L1",
+                "reviewPageIndex": 2
+              },
+              {
+                "question": "What nutrients does mealworm frass contain?",
+                "options": [
+                  "Only nitrogen",
+                  "Nitrogen, phosphorus, and potassium",
+                  "Only water",
+                  "Calcium and iron"
+                ],
+                "correct_index": 1,
+                "reviewLevelId": "mod4-L1",
+                "reviewPageIndex": 2
+              },
+              {
+                "question": "Which is NOT an advantage of mealworm farming over traditional livestock?",
+                "options": [
+                  "Lower land requirements",
+                  "Lower greenhouse gas emissions",
+                  "Faster reproduction",
+                  "Higher individual animal value"
+                ],
+                "correct_index": 3,
+                "reviewLevelId": "mod4-L2",
+                "reviewPageIndex": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-5",
+      "title": "Growing Happy Bugs",
+      "levels": [
+        {
+          "id": "mod5-L1",
+          "title": "The Perfect Bug Home",
+          "type": "lesson",
+          "content": {
+            "pages": [
+              {
+                "title": "Cozy Eggs",
+                "body": "Baby bugs start in tiny eggs! To hatch, they need to stay warm, just like you under a cozy blanket (25-28°C). They also like the air to be a little wet, like a rainforest (60-70% humidity). This helps them wiggle out of their shells in about a week!"
+              },
+              {
+                "title": "Hungry Larvae",
+                "body": "Once they hatch, baby larvae (mealworms) are very hungry! They like the same warm home as the eggs. You should give them fresh yummy food (like bran) every 2-3 days so they can grow big and strong!"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod5-L2",
+          "title": "Sleeping & Growing Up",
+          "type": "lesson",
+          "content": {
+            "pages": [
+              {
+                "title": "Quiet Nap Time",
+                "body": "When larvae turn into pupae, it's their nap time! They need a quiet, still room with no wiggling or loud noises. Keep the room slightly cooler (24-27°C) so they can peacefully turn into beetles in about 10-14 days."
+              },
+              {
+                "title": "Busy Beetles",
+                "body": "When they wake up, they are beautiful darkling beetles! They love a warm, dark room (25-28°C). These busy beetles lay 10 to 20 tiny new eggs every few days to start the cycle all over again!"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod5-M1",
+          "title": "Match Bug Needs",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match each bug stage to what it needs to grow happy!",
+            "pairs": [
+              { "id": "pair-1", "left": "Bug Eggs", "right": "25-28°C and Moist", "reviewLevelId": "mod5-L1", "reviewPageIndex": 0 },
+              { "id": "pair-2", "left": "Larvae (Mealworms)", "right": "Fresh food every 2-3 days", "reviewLevelId": "mod5-L1", "reviewPageIndex": 1 },
+              { "id": "pair-3", "left": "Pupae (Sleepers)", "right": "Quiet, still room", "reviewLevelId": "mod5-L2", "reviewPageIndex": 0 },
+              { "id": "pair-4", "left": "Busy Beetles", "right": "Lay 10-20 tiny new eggs", "reviewLevelId": "mod5-L2", "reviewPageIndex": 1 }
+            ]
+          }
+        },
+        {
+          "id": "mod5-Q1",
+          "title": "Happy Bug Quiz",
+          "type": "quiz",
+          "content": {
+            "questions": [
+              {
+                "question": "How do bug eggs like their room to feel?",
+                "options": ["Ice cold", "Cozy and warm", "Super hot", "Dry as a bone"],
+                "correct_index": 1,
+                "reviewLevelId": "mod5-L1",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "How often should you give hungry larvae fresh food?",
+                "options": ["Every month", "Once a year", "Every 2-3 days", "Never"],
+                "correct_index": 2,
+                "reviewLevelId": "mod5-L1",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "What kind of room do pupae need for their nap?",
+                "options": ["A loud party", "A bouncy castle", "A quiet, still room", "A cold fridge"],
+                "correct_index": 2,
+                "reviewLevelId": "mod5-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "How many tiny eggs do busy beetles lay every few days?",
+                "options": ["0 eggs", "10 to 20 eggs", "1 million eggs", "Just 1 egg"],
+                "correct_index": 1,
+                "reviewLevelId": "mod5-L2",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "Do bugs like a dry room or one that feels like a rainforest?",
+                "options": ["Dry like a desert", "Moist like a rainforest", "Frozen like snow", "Underwater"],
+                "correct_index": 1,
+                "reviewLevelId": "mod5-L1",
+                "reviewPageIndex": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod-6",
+      "title": "Bug Power & Recycling",
+      "levels": [
+        {
+          "id": "mod6-L1",
+          "title": "The Bug Train",
+          "type": "lesson",
+          "content": {
+            "pages": [
+              {
+                "title": "Changing Shapes",
+                "body": "Bugs move through life like a train! They start as an Egg, change into a Crawler (larvae), then into a Sleeper (pupa), and finally into a Walker (beetle). Each stage is special!"
+              },
+              {
+                "title": "Moving Day",
+                "body": "Sometimes we move the bugs to different 'cars' on the train. We might move larvae to a big bin to eat food waste, and then move sleepers back to the hatchery room to grow into beetles."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod6-L2",
+          "title": "Nature's Little Recyclers",
+          "type": "lesson",
+          "content": {
+            "pages": [
+              {
+                "title": "Recycling Superstars",
+                "body": "Bugs are nature's best helpers! They eat our leftover food scraps like veggie peels and old fruit. This cleans up the planet! But remember to pick out yucky plastic and trash first—bugs only eat real food!"
+              },
+              {
+                "title": "Magic Bug Dust",
+                "body": "After bugs eat, they leave behind 'Frass.' It looks like sand, but it's actually magic bug dust for plants! When you put Frass in the garden, plants grow super fast and stay healthy."
+              }
+            ]
+          }
+        },
+        {
+          "id": "mod6-M1",
+          "title": "Bug Train Match",
+          "type": "matching",
+          "coins": 25,
+          "content": {
+            "instruction": "Match the simple bug name to its changing shaped form and function!",
+            "pairs": [
+              { "id": "pair-1", "left": "Crawler", "right": "Larvae", "reviewLevelId": "mod6-L1", "reviewPageIndex": 0 },
+              { "id": "pair-2", "left": "Sleeper", "right": "Pupa", "reviewLevelId": "mod6-L1", "reviewPageIndex": 0 },
+              { "id": "pair-3", "left": "Walker", "right": "Beetle", "reviewLevelId": "mod6-L1", "reviewPageIndex": 0 },
+              { "id": "pair-4", "left": "Magic Bug Dust", "right": "Frass", "reviewLevelId": "mod6-L2", "reviewPageIndex": 1 }
+            ]
+          }
+        },
+        {
+          "id": "mod6-Q1",
+          "title": "Recycling Quiz",
+          "type": "quiz",
+          "content": {
+            "questions": [
+              {
+                "question": "What does a bug become after it wakes up from being a Sleeper (pupa)?",
+                "options": ["A butterfly", "A Walker (beetle)", "A dragon", "A snail"],
+                "correct_index": 1,
+                "reviewLevelId": "mod6-L1",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "What is the 'Magic Bug Dust' called that helps plants grow?",
+                "options": ["Glitter", "Frass", "Snow", "Sugar"],
+                "correct_index": 1,
+                "reviewLevelId": "mod6-L2",
+                "reviewPageIndex": 1
+              },
+              {
+                "question": "What do our bug superstars love to eat?",
+                "options": ["Plastic spoons", "Metal toys", "Veggie peels and food scraps", "Glass bottles"],
+                "correct_index": 2,
+                "reviewLevelId": "mod6-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "What should we do with plastic and trash before giving food to bugs?",
+                "options": ["Feed it to them", "Hide it", "Pick it out and recycle it", "Bury it"],
+                "correct_index": 2,
+                "reviewLevelId": "mod6-L2",
+                "reviewPageIndex": 0
+              },
+              {
+                "question": "Where do we move bugs when they are ready to turn into beetles?",
+                "options": ["The Hatchery", "The Moon", "The Swimming Pool", "The Park"],
+                "correct_index": 0,
+                "reviewLevelId": "mod6-L1",
+                "reviewPageIndex": 1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

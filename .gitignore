@@ -1,0 +1,94 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Local environment files (only the harmless example is tracked)
+.env*
+!.env.example
+
+# Credentials, including accidentally doubled extensions
+*service-account*.json*
+*serviceAccount*.json*
+*service_account*.json*
+*serviceaccount*.json*
+*adminsdk*.json*
+*credentials*.json*
+*secret*.json*
+*.json.json
+google-services.json
+GoogleService-Info.plist
+*.pfx
+*.keystore
+.npmrc
+.netrc
+credentials/
+secrets/
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
+
+# Android/Gradle specific
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/build
+build/
+*.apk
+*.aab
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local Gradle caches
+/gradle/android/
+/gradle/caches/
+/gradle/daemon/
+/gradle/jdks/
+/gradle/kotlin-profile/
+/gradle/native/
+/gradle/wrapper/dists/
+
+# custom
+CLAUDE.md
+/.claude
